@@ -1,3 +1,5 @@
+#HI WARGA GITHUB COMEL DAN MENGGEMASKAN JANGAN DIHUJAT YAKK
+
 # invest-backtest
 
 ini projek gabut doang yak Backtest simple unvest: SMA crossover (beli kalau rata-rata 20 hari di atas rata-rata 50 hari, dilain itu pegang cash) dibandingkan dengan buy and hold. hitungan biaya transaksi, dan metriknya CAGR, volatilitas, Sharpe, sama max drawdown.
