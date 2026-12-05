@@ -1,5 +1,6 @@
-"""Jalankan backtest SMA vs buy and hold di 300 harga acak. Harga acak tidak punya tren yang
-bisa ditebak, jadi strategi teknikal seharusnya tidak menang secara konsisten."""
+"run backtest SMA vs buy and hold di 300 harga acak. Harga acak gakkk punya tren yg
+bisa ditebak, jadi strategi teknikal harusnya ga menang secara konsisten
+
 import numpy as np
 
 from backtest.cli import jalankan
