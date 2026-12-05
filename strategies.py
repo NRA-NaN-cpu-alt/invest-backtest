@@ -6,11 +6,12 @@ def buy_and_hold(prices: pd.Series) -> pd.Series:
 
 
 def sma_cross(prices: pd.Series, fast: int = 20, slow: int = 50) -> pd.Series:
+  
     """Posisi 1 kalau MA cepat di atas MA lambat, selain itu 0.
-
     Sinyal digeser 1 hari (shift) supaya keputusan hari ini cuma pakai harga sampai kemarin.
-    Tanpa shift hasilnya kelihatan bagus tapi sebenarnya curang (lookahead bias).
+    Tanpa shift hasilnya kelihatan bagus tapi sebenarnya curang lookahead bias.
     """
+    
     if fast >= slow:
         raise ValueError("fast harus lebih kecil dari slow")
     ma_cepat = prices.rolling(fast).mean()
